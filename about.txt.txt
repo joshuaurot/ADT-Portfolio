@@ -1,0 +1,1 @@
+This repository will host my assignments and projects for the Application Development course.
